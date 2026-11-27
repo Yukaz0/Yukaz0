@@ -15,7 +15,6 @@ Building high-throughput backend systems, real-time industrial telemetry pipelin
 | [**kafka-ws-bridge**](https://github.com/Yukaz0/kafka-ws-bridge) | Python, FastAPI | Lightweight microservice bridging Apache Kafka to WebSocket clients for high-throughput real-time streaming |
 | [**opc-load-simulator-python**](https://github.com/Yukaz0/opc-load-simulator-python) | Python, JS | Scalable multi-node OPC simulator with GUI for industrial automation load testing |
 | [**digital-gateway-notifier**](https://github.com/Yukaz0/digital-gateway-notifier) | Python | Unified notification gateway service supporting WhatsApp and Telegram integrations |
-| [**monitoring-eos**](https://github.com/Yukaz0/monitoring-eos) | Go | Agent monitoring service for EOS infrastructure |
 
 ---
 
